@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 1 0 0;
+    --foreground: 0.12 0 0;
+    --card: 1 0 0;
+    --card-foreground: 0.12 0 0;
+    --popover: 1 0 0;
+    --popover-foreground: 0.12 0 0;
+    --primary: 0.24 0.12 265;
+    --primary-foreground: 1 0 0;
+    --secondary: 0.95 0.02 265;
+    --secondary-foreground: 0.24 0.12 265;
+    --muted: 0.96 0.01 250;
+    --muted-foreground: 0.45 0.03 265;
+    --accent: 0.75 0.13 68;
+    --accent-foreground: 0.12 0 0;
+    --destructive: 0.53 0.19 25;
+    --destructive-foreground: 1 0 0;
+    --border: 0.9 0.02 265;
+    --input: 0.9 0.02 265;
+    --ring: 0.24 0.12 265;
+    --radius: 0.5rem;
+    --navy: 0.24 0.12 265;
+    --navy-light: 0.35 0.1 265;
+    --navy-dark: 0.16 0.1 265;
+    --gold: 0.75 0.13 68;
+    --chart-1: 0.24 0.12 265;
+    --chart-2: 0.75 0.13 68;
+    --chart-3: 0.55 0.15 145;
+    --chart-4: 0.65 0.12 25;
+    --chart-5: 0.45 0.1 290;
+    --sidebar: 0.97 0.01 265;
+    --sidebar-foreground: 0.12 0 0;
+    --sidebar-primary: 0.24 0.12 265;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.95 0.02 265;
+    --sidebar-accent-foreground: 0.24 0.12 265;
+    --sidebar-border: 0.9 0.02 265;
+    --sidebar-ring: 0.24 0.12 265;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body;
+    scroll-behavior: smooth;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+@layer components {
+  .btn-navy {
+    @apply bg-primary text-primary-foreground hover:opacity-90 transition-all px-6 py-3 rounded font-semibold font-body;
+  }
+  .btn-outline-white {
+    @apply border-2 border-white text-white hover:bg-white hover:text-primary transition-all px-6 py-3 rounded font-semibold font-body;
+  }
+  .section-title {
+    @apply font-display text-3xl md:text-4xl font-bold text-primary;
+  }
+  .section-subtitle {
+    @apply font-body text-muted-foreground text-lg;
+  }
+  .page-header {
+    @apply bg-primary text-white py-16 px-4 text-center;
+  }
+  .card-hover {
+    @apply transition-all duration-300 hover:shadow-xl hover:-translate-y-1;
+  }
+}
